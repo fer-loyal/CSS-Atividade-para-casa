@@ -1,0 +1,38 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: green;
+    color: blue;
+}
+
+.cabecalho p:first-of-type {
+    background-color:#db67e6;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size:32px ;
+
+}
+
+.cabecalho p:last-of-type{
+    background-color:#db67e6;
+    color: blue;
+    text-align: center;
+    
+}
+
+.conteudo {
+    background-color: #000FFF;
+    color: deeppink;
+}
+
+.conteudo p {
+    color: #E4005A;
+    font-size: 42px;
+}
+
+.conteudo p:nth-of-type(3) { /* apesar de ser o 4° filho, ele é o terceiro p */
+    color: purple;
+}
